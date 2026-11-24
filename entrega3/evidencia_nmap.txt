@@ -1,0 +1,177 @@
+# Nmap 7.993 scan initiated Mon Nov 23 15:40:35 2026 as: D:\\Downloads\\nmap.exe -sn -oN evidencia_nmap.txt 127.0.0.1
+Nmap scan report for localhost (127.0.0.1)
+Host is up.
+# Nmap done at Mon Nov 23 15:40:35 2026 -- 1 IP address (1 host up) scanned in 0.06 seconds
+# Nmap 7.993 scan initiated Mon Nov 23 15:40:44 2026 as: D:\\Downloads\\nmap.exe -sV -T3 -oN evidencia_nmap.txt --append-output 127.0.0.1
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.000015s latency).
+Not shown: 995 closed tcp ports (reset)
+PORT     STATE SERVICE       VERSION
+135/tcp  open  msrpc         Microsoft Windows RPC
+445/tcp  open  microsoft-ds?
+1042/tcp open  afrog?
+3306/tcp open  mysql         MySQL 8.0.46
+9010/tcp open  websocket     WebSocket++ 0.8.2
+Service Info: OS: Windows; CPE: cpe:/o:microsoft:windows
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Mon Nov 23 15:40:56 2026 -- 1 IP address (1 host up) scanned in 11.30 seconds
+# Nmap 7.993 scan initiated Mon Nov 23 15:41:06 2026 as: D:\\Downloads\\nmap.exe -p- -T3 -oN evidencia_nmap.txt --append-output 127.0.0.1
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.000058s latency).
+Not shown: 65505 closed tcp ports (reset)
+PORT      STATE    SERVICE
+135/tcp   open     msrpc
+137/tcp   filtered netbios-ns
+445/tcp   open     microsoft-ds
+1042/tcp  open     afrog
+3306/tcp  open     mysql
+5040/tcp  open     unknown
+6463/tcp  open     unknown
+7680/tcp  open     pando-pub
+9010/tcp  open     sdr
+9012/tcp  open     unknown
+9013/tcp  open     unknown
+9014/tcp  open     unknown
+9180/tcp  open     unknown
+13030/tcp open     unknown
+13031/tcp open     unknown
+13032/tcp open     unknown
+22112/tcp open     unknown
+27339/tcp open     unknown
+33060/tcp open     mysqlx
+36635/tcp open     unknown
+45654/tcp open     unknown
+45658/tcp open     unknown
+49664/tcp open     unknown
+49665/tcp open     unknown
+49666/tcp open     unknown
+49667/tcp open     unknown
+49669/tcp open     unknown
+49677/tcp open     unknown
+50100/tcp open     unknown
+51100/tcp open     unknown
+
+# Nmap done at Mon Nov 23 15:41:10 2026 -- 1 IP address (1 host up) scanned in 3.23 seconds
+# Nmap 7.993 scan initiated Mon Nov 23 15:45:14 2026 as: D:\\Downloads\\nmap.exe -sV -T3 -oN evidencia_nmap.txt --append-output 192.168.0.15
+# Nmap done at Mon Nov 23 15:45:17 2026 -- 1 IP address (0 hosts up) scanned in 3.23 seconds
+# Nmap 7.993 scan initiated Mon Nov 23 15:46:11 2026 as: D:\\Downloads\\nmap.exe -sV -T3 -oN evidencia_nmap.txt --append-output 192.168.1.13
+Nmap scan report for 192.168.1.13
+Host is up (0.000058s latency).
+Not shown: 996 closed tcp ports (reset)
+PORT     STATE SERVICE       VERSION
+135/tcp  open  msrpc         Microsoft Windows RPC
+139/tcp  open  netbios-ssn   Microsoft Windows netbios-ssn
+445/tcp  open  microsoft-ds?
+3306/tcp open  mysql         MySQL (unauthorized)
+Service Info: OS: Windows; CPE: cpe:/o:microsoft:windows
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Mon Nov 23 15:46:18 2026 -- 1 IP address (1 host up) scanned in 6.82 seconds
+# Nmap 7.993 scan initiated Mon Nov 23 15:47:23 2026 as: D:\\Downloads\\nmap.exe -p22 --script ssh2-enum-algos,ssh-auth-methods -oN evidencia_nmap.txt --append-output 127.0.0.1
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.00s latency).
+
+PORT   STATE  SERVICE
+22/tcp closed ssh
+
+# Nmap done at Mon Nov 23 15:47:23 2026 -- 1 IP address (1 host up) scanned in 0.14 seconds
+# Nmap 7.993 scan initiated Mon Nov 23 16:34:27 2026 as: D:\\Downloads\\nmap.exe -p22 --script ssh2-enum-algos,ssh-auth-methods -oN evidencia_nmap.txt --append-output 127.0.0.1
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.0010s latency).
+
+PORT   STATE SERVICE
+22/tcp open  ssh
+| ssh2-enum-algos: 
+|   kex_algorithms: (10)
+|       curve25519-sha256
+|       curve25519-sha256@libssh.org
+|       ecdh-sha2-nistp256
+|       ecdh-sha2-nistp384
+|       ecdh-sha2-nistp521
+|       diffie-hellman-group-exchange-sha256
+|       diffie-hellman-group16-sha512
+|       diffie-hellman-group18-sha512
+|       diffie-hellman-group14-sha256
+|       kex-strict-s-v00@openssh.com
+|   server_host_key_algorithms: (4)
+|       rsa-sha2-512
+|       rsa-sha2-256
+|       ecdsa-sha2-nistp256
+|       ssh-ed25519
+|   encryption_algorithms: (6)
+|       chacha20-poly1305@openssh.com
+|       aes128-ctr
+|       aes192-ctr
+|       aes256-ctr
+|       aes128-gcm@openssh.com
+|       aes256-gcm@openssh.com
+|   mac_algorithms: (8)
+|       umac-64-etm@openssh.com
+|       umac-128-etm@openssh.com
+|       hmac-sha2-256-etm@openssh.com
+|       hmac-sha2-512-etm@openssh.com
+|       umac-64@openssh.com
+|       umac-128@openssh.com
+|       hmac-sha2-256
+|       hmac-sha2-512
+|   compression_algorithms: (2)
+|       none
+|_      zlib@openssh.com
+| ssh-auth-methods: 
+|   Supported authentication methods: 
+|     publickey
+|     password
+|_    keyboard-interactive
+
+# Nmap done at Mon Nov 23 16:34:27 2026 -- 1 IP address (1 host up) scanned in 0.21 seconds
+# Nmap 7.993 scan initiated Mon Nov 23 16:54:35 2026 as: D:\\Downloads\\nmap.exe -sV -p22 -oN evidencia_nmap.txt --append-output 127.0.0.1
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.00s latency).
+
+PORT   STATE SERVICE VERSION
+22/tcp open  ssh     OpenSSH for_Windows_9.5 (protocol 2.0)
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Mon Nov 23 16:54:35 2026 -- 1 IP address (1 host up) scanned in 0.27 seconds
+# Nmap 7.993 scan initiated Mon Nov 23 16:54:41 2026 as: D:\\Downloads\\nmap.exe -sV -p22 -oN evidencia_nmap.txt --append-output 192.168.1.13
+Nmap scan report for 192.168.1.13
+Host is up (0.00s latency).
+
+PORT   STATE SERVICE VERSION
+22/tcp open  ssh     OpenSSH for_Windows_9.5 (protocol 2.0)
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Mon Nov 23 16:54:42 2026 -- 1 IP address (1 host up) scanned in 0.77 seconds
+# Nmap 7.993 scan initiated Mon Nov 23 20:46:17 2026 as: D:\\Downloads\\nmap.exe -p22 --script ssh-auth-methods -oN evidencia_nmap.txt --append-output 127.0.0.1
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.00s latency).
+
+PORT   STATE SERVICE
+22/tcp open  ssh
+| ssh-auth-methods: 
+|   Supported authentication methods: 
+|_    publickey
+
+# Nmap done at Mon Nov 23 20:46:17 2026 -- 1 IP address (1 host up) scanned in 0.20 seconds
+# Nmap 7.993 scan initiated Mon Nov 23 20:48:30 2026 as: D:\\Downloads\\nmap.exe -sV -T3 -oN evidencia_nmap.txt --append-output 192.168.1.13
+Nmap scan report for 192.168.1.13
+Host is up (0.00050s latency).
+Not shown: 996 closed tcp ports (reset)
+PORT    STATE SERVICE       VERSION
+22/tcp  open  ssh           OpenSSH for_Windows_9.5 (protocol 2.0)
+135/tcp open  msrpc         Microsoft Windows RPC
+139/tcp open  netbios-ssn   Microsoft Windows netbios-ssn
+445/tcp open  microsoft-ds?
+Service Info: OS: Windows; CPE: cpe:/o:microsoft:windows
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Mon Nov 23 20:48:36 2026 -- 1 IP address (1 host up) scanned in 6.83 seconds
+# Nmap 7.993 scan initiated Mon Nov 23 20:49:17 2026 as: D:\\Downloads\\nmap.exe -p22 -oN evidencia_nmap.txt --append-output 192.168.1.13
+Nmap scan report for 192.168.1.13
+Host is up (0.00s latency).
+
+PORT   STATE  SERVICE
+22/tcp closed ssh
+
+# Nmap done at Mon Nov 23 20:49:17 2026 -- 1 IP address (1 host up) scanned in 0.61 seconds
