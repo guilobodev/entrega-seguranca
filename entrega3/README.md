@@ -15,7 +15,6 @@ Foi utilizado o **Nmap** para realizar a varredura de portas e enumeração de s
 * **Varredura local (`127.0.0.1`):** 29 portas abertas identificadas.
 * **Varredura pela rede (`192.168.1.13`):** 4 portas expostas (`135`, `139`, `445` e `3306`).
 * **Principais riscos críticos:** Banco de dados MySQL (`3306`) e compartilhamento de arquivos SMB (`445`) acessíveis pela rede local.
-* **Mitigação:** Foram aplicadas três correções imediatas e validadas com uma nova varredura (detalhes na seção 7).
 
 ---
 
@@ -61,16 +60,12 @@ O ambiente foi montado diretamente no computador pessoal com Windows, atuando si
 | **22** | TCP | SSH (Temporário) | Médio | Manter desativado fora de uso; se ativo, autenticar apenas por chave. |
 
 ### 5.2 Portas Restritas ao Ambiente Local (`127.0.0.1`)
-As demais portas identificadas no endereço de loopback não estão acessíveis pela rede e apresentam baixo risco. O mapeamento via PowerShell identificou os seguintes processos:
 * **ASUS (Armoury Crate / ROG):** `1042`, `9012–9014`, `13030–13032`, `22112`, `50100`, `51100`
 * **Logitech G HUB:** `9010`, `9180`, `45654`
 * **Discord:** `6463`
 * **VS Code:** `36635`, `45658`
 * **Serviços do Windows:** `5040`, `7680` e faixa dinâmica `49664–49677`
 * **Pendência (`27339`):** Associada ao processo `System`; necessita investigação posterior.
-
-> **Nota técnica:** O Nmap atribuiu nomes genéricos (como `afrog` e `sdr`) com base apenas na porta padrão. A identificação real dos softwares foi confirmada pelo mapeamento de processos do sistema operacional.
-
 ---
 
 ## 6. Hardening do Servidor SSH
