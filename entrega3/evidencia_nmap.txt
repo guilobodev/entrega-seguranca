@@ -52,8 +52,6 @@ PORT      STATE    SERVICE
 50100/tcp open     unknown
 51100/tcp open     unknown
 
-# Nmap done at Mon Nov 23 15:41:10 2026 -- 1 IP address (1 host up) scanned in 3.23 seconds
-# Nmap 7.993 scan initiated Mon Nov 23 15:45:14 2026 as: D:\\Downloads\\nmap.exe -sV -T3 -oN evidencia_nmap.txt --append-output 192.168.0.15
 # Nmap done at Mon Nov 23 15:45:17 2026 -- 1 IP address (0 hosts up) scanned in 3.23 seconds
 # Nmap 7.993 scan initiated Mon Nov 23 15:46:11 2026 as: D:\\Downloads\\nmap.exe -sV -T3 -oN evidencia_nmap.txt --append-output 192.168.1.13
 Nmap scan report for 192.168.1.13
