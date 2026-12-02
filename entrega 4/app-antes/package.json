@@ -1,0 +1,13 @@
+{
+  "name": "entrega4-app-antes",
+  "version": "1.0.0",
+  "description": "Versao inicial (vulneravel) da aplicacao para auditoria da Entrega 4",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test.js"
+  },
+  "dependencies": {
+    "express": "4.17.1"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "entrega4-app-depois",
+  "version": "1.0.0",
+  "description": "Versao corrigida da aplicacao apos auditoria da Entrega 4",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
